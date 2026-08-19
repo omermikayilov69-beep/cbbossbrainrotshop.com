@@ -1,0 +1,6 @@
+{
+  "name": "CBBOSS SHOP",
+  "description": "Roblox Steal a Brainrot oyun mağazası. İlanlar, güvenli game pass ile satın alım ve anlık canlı sohbet teslimat sistemi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

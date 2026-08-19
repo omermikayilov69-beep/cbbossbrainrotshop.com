@@ -1,0 +1,62 @@
+[
+  {
+    "id": "item_2",
+    "title": "Rainbow UFO Cow (Gökkuşağı UFO İneği)",
+    "category": "secret",
+    "priceRobux": 850,
+    "priceTL": 250,
+    "rarity": "Secret",
+    "stats": "🛸 Uçma Yeteneği | 🌈 Gökkuşağı İzi | 💰 25M/sn Cash",
+    "description": "Gizli UFO Uzaylı İnek! Oyunun en nadir gizli Brainrotlarından biri. Yüksek pasif gelir ve harita üzerinde uçuş avantajı sunar.",
+    "imageUrl": "/src/assets/images/ufo_cow_1787148104455.jpg",
+    "stock": 5,
+    "isFeatured": true,
+    "badgeText": "✨ SECRET",
+    "createdAt": "2026-08-19T14:11:14.124Z"
+  },
+  {
+    "id": "item_3",
+    "title": "Voxel Grass Elephant (Çimen Voxel Fil)",
+    "category": "pets",
+    "priceRobux": 350,
+    "priceTL": 100,
+    "rarity": "Mythic",
+    "stats": "🐘 +200% Depolama | 🌿 Görünmezlik Kalkanı | 🛡️ Çalınamaz",
+    "description": "Bloklu Voxel yeşil çimen fili! Brainrotlarınızı diğer oyunculardan koruyan özel zırh ve devasa taşıma kapasitesi.",
+    "imageUrl": "/src/assets/images/grass_elephant_1787148119085.jpg",
+    "stock": 18,
+    "isFeatured": true,
+    "badgeText": "🛡️ TANK",
+    "createdAt": "2026-08-19T14:11:14.124Z"
+  },
+  {
+    "id": "item_4",
+    "title": "Golden Wooden Bat Dummy (Altın Sopalı Kukla)",
+    "category": "brainrots",
+    "priceRobux": 450,
+    "priceTL": 130,
+    "rarity": "Legendary",
+    "stats": "🏏 +400% Vuruş Gücü | 💥 Rakipleri Bayıltma",
+    "description": "Elinde altın sopasıyla dolaşan koruyucu Brainrot! Rakip oyuncular senin üssüne yaklaşınca otomatik saldırır.",
+    "imageUrl": "/src/assets/images/cbboss_banner_1787148075961.jpg",
+    "stock": 9,
+    "isFeatured": false,
+    "badgeText": "⚔️ SALDIRI",
+    "createdAt": "2026-08-19T14:11:14.124Z"
+  },
+  {
+    "id": "item_5",
+    "title": "Instant Steal VIP Gamepass (Anında Çalma VIP)",
+    "category": "gamepass",
+    "priceRobux": 600,
+    "priceTL": 180,
+    "rarity": "Godly",
+    "stats": "⏱️ Bekleme Süresi Yok | 🔓 2x Kasa Hızı",
+    "description": "Oyun içi Steal a Brainrot VIP Gamepass. Tüm kasaları anında açın ve bekleme süresi olmadan çalın.",
+    "imageUrl": "/src/assets/images/cbboss_banner_1787148075961.jpg",
+    "stock": 99,
+    "isFeatured": false,
+    "badgeText": "👑 VIP",
+    "createdAt": "2026-08-19T14:11:14.124Z"
+  }
+]
